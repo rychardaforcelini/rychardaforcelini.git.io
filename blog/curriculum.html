@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meu Blog | Currículo</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">meu<span>.</span>blog</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">Sobre Mim</a></li>
+        <li><a href="curriculum.html">Currículo</a></li>
+        <li><a href="contact.html">Contato</a></li>
+        <li><a href="receitas.html">Receitas</a></li>
+      </ul>
+      <div class="nav-controls">
+        <button class="btn-icon" id="btn-font-down" title="Diminuir fonte">A-</button>
+        <button class="btn-icon" id="btn-font-up" title="Aumentar fonte">A+</button>
+        <button class="btn-icon" id="btn-dark-mode">🌙 Escuro</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <header class="page-header">
+    <div class="container">
+      <h1>Currículo</h1>
+      <p>Formação, experiências e competências técnicas</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+
+        <!-- FORMAÇÃO ACADÊMICA -->
+        <div class="cv-section">
+          <h2>Formação Acadêmica</h2>
+          <table class="cv-table" aria-label="Formação acadêmica">
+            <thead>
+              <tr>
+                <th>Instituição</th>
+                <th>Curso</th>
+                <th>Período</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Universidade de Passo Fundo (UPF)</strong></td>
+                <td>Ciência da Computação</td>
+                <td>2026 – </td>
+                <td><span class="badge">Em andamento</span></td>
+              </tr>
+              <tr>
+                <td>Escola Estadual de Ensino Médio Cecy leite Costa</td>
+                <td>Ensino Médio</td>
+                <td>2019 – 2021</td>
+                <td><span class="badge green">Concluído</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- COMPETÊNCIAS TÉCNICAS -->
+        <div class="cv-section">
+          <h2>Competências Técnicas</h2>
+          <table class="cv-table" aria-label="Competências técnicas">
+            <thead>
+              <tr>
+                <th>Tecnologia</th>
+                <th>Nível</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>HTML5</td>
+                <td><span class="badge">Básico</span></td>
+              </tr>
+              <tr>
+                <td>JavaScript</td>
+                <td><span class="badge">Básico</span></td>
+              </tr>
+              <tr>
+                <td>Git &amp; GitHub</td>
+                <td><span class="badge">Básico</span></td>
+              </tr>
+              <tr>
+                <td>Python</td>
+                <td><span class="badge">Básico</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- EXPERIÊNCIA -->
+        <div class="cv-section">
+          <h2>Experiências</h2>
+          <ul class="experience-list">
+            <li class="exp-item">
+              <p class="exp-title">Auxiliar de Logistica</p>
+              <p class="exp-org">Vittore Labs — Passo Fundo, RS</p>
+              <p class="exp-period">Dez 2024 – Jun 2026</p>
+              <p class="exp-desc">Atendimento a chamados de suporte, manutenção de hardware e configuração de redes em pequenas empresas. Auxiliei na implantação de sistemas internos e treinamento de usuários.</p>
+            </li>
+            <li class="exp-item">
+              <p class="exp-title">Designer Grafico</p>
+              <p class="exp-org">Grafica — Passo Fundo, RS</p>
+              <p class="exp-period">Ago 2023 – Mai 2024</p>
+              <p class="exp-desc">Apoio aos alunos nas disciplinas de programação introdutória, auxílio na resolução de exercícios práticos e manutenção dos equipamentos do laboratório.</p>
+            </li>
+          </ul>
+        </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>© 2025 meu.blog — Desenvolvido com HTML5, CSS3 e JavaScript</span>
+      <span>UPF · Web Lab · ITEC</span>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

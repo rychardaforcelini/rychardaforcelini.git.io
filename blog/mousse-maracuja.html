@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meu Blog | Mousse de Maracujá</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">meu<span>.</span>blog</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">Sobre Mim</a></li>
+        <li><a href="curriculum.html">Currículo</a></li>
+        <li><a href="contact.html">Contato</a></li>
+        <li><a href="receitas.html">Receitas</a></li>
+      </ul>
+      <div class="nav-controls">
+        <button class="btn-icon" id="btn-font-down" title="Diminuir fonte">A-</button>
+        <button class="btn-icon" id="btn-font-up" title="Aumentar fonte">A+</button>
+        <button class="btn-icon" id="btn-dark-mode">🌙 Escuro</button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- HERO DA RECEITA -->
+    <header class="mousse-hero">
+      <div class="container">
+        <p style="font-size:0.8rem;letter-spacing:0.15em;text-transform:uppercase;opacity:0.8;margin-bottom:0.75rem;">
+          <a href="receitas.html" style="color:rgba(255,255,255,0.8);">← Receitas</a>
+        </p>
+        <h1>🥭 Mousse de Maracujá</h1>
+        <p>Cremoso, refrescante e com aquele toque azedinho irresistível</p>
+
+        <div class="mousse-meta">
+          <div class="meta-item">
+            <span class="meta-value">15 min</span>
+            <span class="meta-label">Preparo</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-value">4 h</span>
+            <span class="meta-label">Geladeira</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-value">6</span>
+            <span class="meta-label">Porções</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-value">Fácil</span>
+            <span class="meta-label">Dificuldade</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- CONTEÚDO DA RECEITA -->
+    <section class="section">
+      <div class="container">
+        <div class="mousse-layout">
+
+          <!-- INGREDIENTES (sidebar) -->
+          <aside>
+            <div class="ingredientes-card">
+              <h2>🛒 Ingredientes</h2>
+              <ul class="ingredientes-list">
+                <li>1 lata de leite condensado</li>
+                <li>1 lata de creme de leite</li>
+                <li>1 lata de suco de maracujá concentrado</li>
+                <li>1/2 xícara H²O</li>
+              </ul>
+
+              <div style="margin-top:1.5rem; padding:1rem; background:var(--color-bg); border-radius:8px; font-size:0.85rem; color:var(--color-text-muted);">
+                <strong style="color:var(--color-text); display:block; margin-bottom:0.4rem;">💡 Dica</strong>
+                Use suco de maracujá natural, coado, para uma mousse com sabor mais intenso e fresco.
+              </div>
+            </div>
+          </aside>
+
+          <!-- MODO DE PREPARO -->
+          <article>
+            <h2 class="preparo-section">📋 Modo de Preparo</h2>
+            <br></br>
+            <ol class="step-list">
+              <li class="step-item">
+                <span class="step-num" aria-hidden="true">1</span>
+                <p class="step-text">
+                  Em um liquidificador, bata o leite condensado, o creme de leite e o suco de maracujá até obter uma mistura homogênea.
+                </p>
+              </li>
+              <li class="step-item">
+                <span class="step-num" aria-hidden="true">2</span>
+                <p class="step-text">
+                  Se estiver muito densa, adicione mais água e bata por mais <strong>alguns segundos</strong>
+                </p>
+              </li>
+              <li class="step-item">
+                <span class="step-num" aria-hidden="true">3</span>
+                <p class="step-text">
+                  Despeje a musse em taças indivuduais e leve à geladeira por cerca de 4 horas ou até que esteja firme.
+                </p>
+              </li>
+              <li class="step-item">
+                <span class="step-num" aria-hidden="true">4</span>
+                <p class="step-text">
+                  Sirva gelado e bom apetite!
+                </p>
+              </li>
+
+              <div>
+                <p>"Receita muito boa, eu recomendo"</p>
+               <p>- Prof. Pablo Leon Rodrigues</p>
+              </div>
+
+            </ol>
+
+            <!-- INFORMAÇÕES NUTRICIONAIS -->
+            <section style="margin-top: 3rem;">
+              <h2 style="font-size:1.3rem; margin-bottom:1.25rem; display:flex; align-items:center; gap:0.6rem;">
+                Informações por Porção
+                <span style="flex:1; height:1px; background:var(--color-border); display:block;"></span>
+              </h2>
+              <table class="cv-table" aria-label="Informações nutricionais aproximadas por porção">
+                <thead>
+                  <tr>
+                    <th>Nutriente</th>
+                    <th>Quantidade aprox.</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Calorias</td><td>260 kcal</td></tr>
+                  <tr><td>Carboidratos</td><td>38 g</td></tr>
+                  <tr><td>Proteínas</td><td>5 g</td></tr>
+                  <tr><td>Gorduras totais</td><td>10 g</td></tr>
+                </tbody>
+              </table>
+              <p style="font-size:0.78rem; color:var(--color-text-muted); margin-top:0.5rem;">* Valores aproximados. Podem variar conforme as marcas dos ingredientes utilizados.</p>
+            </section>
+
+            <div style="margin-top:2rem; text-align:center;">
+              <a href="receitas.html" class="btn-primary" style="display:inline-block;">← Voltar para Receitas</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>© 2025 meu.blog — Desenvolvido com HTML5, CSS3 e JavaScript</span>
+      <span>UPF · Web Lab · ITEC</span>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
